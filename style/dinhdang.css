@@ -1,0 +1,14 @@
+@charset "utf-8";
+/* CSS Document */
+*{ margin:auto;}
+.khung{
+	width: 500px;
+	height: 130px;
+	border:#050505 1px solid;
+	background:#1FE46C;
+}
+.a{
+	background:#236B31;
+	color: aliceblue;
+	font-weight: bold;
+}
